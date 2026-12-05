@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://sycl8va7pa4l"]
+
+[ext_resource type="Script" uid="uid://dji1xy8qb0ivh" path="res://playboard/cell/q_cell.gd" id="1_1ratk"]
+[ext_resource type="Texture2D" uid="uid://jppkmxbol1xi" path="res://sprites/cell.png" id="2_fl2ay"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1ratk"]
+size = Vector2(301, 181)
+
+[node name="QCell" type="Area2D" unique_id=1987001688]
+script = ExtResource("1_1ratk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1941829]
+position = Vector2(152.5, 92.5)
+scale = Vector2(0.9468749, 1.0166667)
+texture = ExtResource("2_fl2ay")
+
+[node name="Label" type="Label" parent="." unique_id=834941000]
+offset_right = 302.0
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=211956931]
+position = Vector2(152.5, 92.5)
+shape = SubResource("RectangleShape2D_1ratk")

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dcg6bv0s43lv1"]
+
+[ext_resource type="Script" uid="uid://b8qpqwf1v8f7i" path="res://playboard/jpordy_board.gd" id="1_jftoc"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_jftoc"]
+distance = -647.0
+
+[node name="JpordyBoard" type="Node2D" unique_id=1408379292]
+script = ExtResource("1_jftoc")
+
+[node name="title borders" type="StaticBody2D" parent="." unique_id=467660175]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="title borders" unique_id=638944035]
+shape = SubResource("WorldBoundaryShape2D_jftoc")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="title borders" unique_id=748242198]
+position = Vector2(650, 29)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_jftoc")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="title borders" unique_id=1964103348]
+position = Vector2(1069, 648)
+rotation = -3.1415927
+shape = SubResource("WorldBoundaryShape2D_jftoc")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="title borders" unique_id=968442550]
+position = Vector2(647, 0)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_jftoc")
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=625141918]
+offset_right = 40.0
+offset_bottom = 40.0

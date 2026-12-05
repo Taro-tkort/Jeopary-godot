@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://byhjhvswkoblq"]
+
+[ext_resource type="Script" uid="uid://byx1yql0nx1ux" path="res://QnAboard/qna_board.gd" id="1_ut740"]
+[ext_resource type="Texture2D" uid="uid://g54ikhllskg8" path="res://sprites/yung weej.png" id="2_p36f0"]
+
+[node name="QnaBoard" type="Control" unique_id=133828226]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ut740")
+
+[node name="backround" type="TextureRect" parent="." unique_id=560533226]
+layout_mode = 0
+offset_left = 3.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("2_p36f0")
+
+[node name="picture" type="TextureRect" parent="." unique_id=1466451624]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 241.0
+offset_right = 1559.0
+offset_bottom = 851.0
+
+[node name="Label" type="Label" parent="." unique_id=161265432]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 5.0
+offset_right = 1922.0
+offset_bottom = 205.0

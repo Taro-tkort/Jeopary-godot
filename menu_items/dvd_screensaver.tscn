@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b0w40gf2mk3n8"]
+
+[ext_resource type="Script" uid="uid://dmtu52drou6f2" path="res://menu_items/dvd_screensaver.gd" id="1_bcsse"]
+[ext_resource type="Texture2D" uid="uid://crgymdg55sbtu" path="res://sprites/dvd.png" id="1_mx5a5"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bcsse"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ru1wt"]
+size = Vector2(305.5, 178.75)
+
+[node name="DvdScreensaver" type="RigidBody2D" unique_id=1249107004]
+mass = 1000.0
+physics_material_override = SubResource("PhysicsMaterial_bcsse")
+gravity_scale = 0.0
+inertia = 1000.0
+lock_rotation = true
+script = ExtResource("1_bcsse")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=832911513]
+position = Vector2(248.25, 158.625)
+shape = SubResource("RectangleShape2D_ru1wt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1554011424]
+position = Vector2(248, 159)
+scale = Vector2(0.6353823, 0.36636603)
+texture = ExtResource("1_mx5a5")
