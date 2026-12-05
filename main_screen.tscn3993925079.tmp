@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://d30go05ygxau7"]
+
+[ext_resource type="Script" uid="uid://dp06bo74cpgh8" path="res://main_menu.gd" id="1_tjn2e"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ah4or"]
+distance = -859.0
+
+[node name="main screen border" type="StaticBody2D" unique_id=1693432142]
+input_pickable = true
+script = ExtResource("1_tjn2e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1617010286]
+position = Vector2(938, 217)
+shape = SubResource("WorldBoundaryShape2D_ah4or")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=674157411]
+position = Vector2(1057, 494)
+rotation = 4.712389
+shape = SubResource("WorldBoundaryShape2D_ah4or")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1062713177]
+position = Vector2(1105, 855)
+rotation = -3.1415927
+shape = SubResource("WorldBoundaryShape2D_ah4or")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1979620322]
+position = Vector2(862, 353)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_ah4or")
